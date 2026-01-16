@@ -1,0 +1,6 @@
+export const products = [
+  { id: 1, name: 'Minimalist Watch', price: 120, image: 'https://images.unsplash.com/photo-1591508240937-7bbf3674d427?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8bWluaW1hbGlzdCUyMHdhdGNoJTIwZm9yJTIwc2FsZXxlbnwwfHwwfHx8MA%3D%3D' },
+  { id: 2, name: 'Leather Bag', price: 250, image: 'https://images.unsplash.com/photo-1473188588951-666fce8e7c68?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bGVhdGhlciUyMGJhZ3xlbnwwfHwwfHx8MA%3D%3D' },
+  { id: 3, name: 'Wireless Headphones', price: 80, image: 'https://plus.unsplash.com/premium_photo-1679513691474-73102089c117?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8d2lyZWxlc3MlMjBoZWFkcGhvbmVzfGVufDB8fDB8fHww' },
+  { id: 4, name: 'Sunglasses', price: 45, image: 'https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8c3VuZ2xhc3Nlc3xlbnwwfHwwfHx8MA%3D%3D' },
+];
